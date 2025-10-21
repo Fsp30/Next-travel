@@ -1,0 +1,6 @@
+[submodule "Next-travel-frontend"]
+	path = Next-travel-frontend
+	url = https://github.com/Fsp30/Next-travel-frontend.git
+[submodule "Next-travel-backend"]
+	path = Next-travel-backend
+	url = https://github.com/Fsp30/Next-travel-backend.git
